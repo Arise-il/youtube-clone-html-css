@@ -1,0 +1,96 @@
+.side-bar {
+  position: fixed;
+  width: 200px;
+  left: 0;
+  top: 56px;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;       /* Adds a vertical scrollbar only when content overflows */
+  overflow-x: hidden;     /* Prevents horizontal stretching or scrolling */
+}
+.side-1, .side-2, .side-3,
+.side-4, .side-5, .side-6,
+.side-7 {
+  padding: 12px;
+  border-block: 2px solid hsl(0, 0%, 90%);
+  border-width: 0.5px;
+  text-align: left;
+}
+.row-1, .row-2, .row-3,
+.row-4, .row-5, .row-6 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: left;
+  height: 35px;
+  width: 180;
+  background-color: white;
+  border-radius: 10px;
+  
+}
+
+.row-title:hover, .row-1:hover, .row-2:hover, .row-3:hover,
+.row-4:hover, .row-5:hover, .row-6:hover {
+  background-color: hsl(0, 0%, 95%);
+}
+
+.big-title {
+  display: flex;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 500;
+  width: 100%;
+  padding: 12px;
+  cursor: pointer;
+}
+.title {
+  text-align: left;
+  padding-left: 15px;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  width: 100%;
+  cursor: pointer;
+}
+
+.sidebar-channel-picture {
+  margin-left: 20px;
+  height: 30px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.side-channel {
+  text-align: left;
+  padding-left: 10px;
+  margin: 0;
+  font-size: 12px;
+  font-weight: 400;
+  width: 100%;
+  cursor: pointer;
+}
+.about {
+  font-size: 10px;
+  font-weight: bold;
+  color: hsl(0, 0%, 50%);
+  cursor: pointer;
+}
+
+.sidebar-icon {
+  height: 25px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+.row-title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  text-align: left;
+  height: 35px;
+  width: 180;
+  background-color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  padding-left: 20px;
+}

@@ -1,0 +1,57 @@
+body {
+  padding-left: 200px;
+  padding-top: 56px;
+  font-family: roboto;
+  margin: 0;
+}
+
+.grid-videos{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 20px;
+  row-gap: 40px;
+  padding: 20px;
+  background-color: hsl(0, 0%, 95%);
+}
+.thumbnail {
+  height: 300px;
+  width: 100%;
+  border-radius: 10px;
+}
+
+.video-description {
+  display: flex;
+  
+}
+
+.channel-picture {
+  height: 40px;
+  border-radius: 30px;
+  margin-top: 15px;
+}
+
+.video-title {
+  font-weight: bold;
+  margin-top: 15px;
+  margin-left: 10px;
+  font-size: 14px;
+}
+
+.channel-name,
+.views-date {
+  font-size: 12px;
+  margin-top: 0;
+  margin-bottom: 5px;
+  margin-left: 10px;
+  color: hsl(0, 0%, 40%);
+}
+.video:hover {
+  background-color: hsl(0, 0%, 90%);
+  border-radius: 10px;
+}
+
+.text-link {
+  color: inherit;         /* 1. Forces the text to use its original color */
+  text-decoration: none;  /* 2. Removes the automatic underline */
+}
+

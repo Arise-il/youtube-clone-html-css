@@ -1,0 +1,23 @@
+.left-side {
+  display: flex;
+  align-items: center;
+}
+.hamburger-menu{
+  height: 24px;
+}
+
+.youtube-logo {
+  height: 23px;
+  margin-left: 20px;
+}
+
+.region {
+  font-family: 'Roboto', sans-serif;
+  align-items: top;
+  height: 100%;
+  padding-top: 12px;
+  padding-left: 4px;
+  font-size: 10px;
+  color: hsl(0, 0%, 50%);
+  box-sizing: border-box;
+}
