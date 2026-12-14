@@ -46,8 +46,9 @@
           </svg>
           Create
         </button>
-        <button class="icon-button" aria-label="Notifications" popovertarget="notifications-panel">
+        <button class="icon-button" aria-label="Notifications, 2 unread" popovertarget="notifications-panel">
           <img src="icons/notifications.svg" alt="">
+          <span class="notification-count" aria-hidden="true">2</span>
         </button>
         <button class="icon-button" aria-label="Account" popovertarget="account-panel">
           <img class="profile-picture" src="profile pictures/cat_profile_picture.png" alt="">
@@ -62,7 +63,20 @@
       </div>
       <div class="header-panel" id="notifications-panel" popover>
         <h2>Notifications</h2>
-        <p>No new notifications</p>
+        <a class="notification" href="https://youtu.be/n2RNcPRtAiY">
+          <img class="profile-picture" src="profile pictures/channel-1.jpeg" alt="">
+          <span>
+            <strong>Marques Brownlee</strong>
+            Talking Tech and AI with Google CEO Sundar Pichai!
+          </span>
+        </a>
+        <a class="notification" href="https://youtu.be/fNVa1qMbF9Y">
+          <img class="profile-picture" src="profile pictures/channel-7.jpeg" alt="">
+          <span>
+            <strong>RealLifeLore</strong>
+            Why Planes Don't Fly Over Tibet
+          </span>
+        </a>
       </div>
       <div class="header-panel" id="account-panel" popover>
         <h2>Account</h2>

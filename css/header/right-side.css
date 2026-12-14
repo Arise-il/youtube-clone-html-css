@@ -54,10 +54,29 @@
   border-bottom: 1px solid var(--divider);
 }
 
-.header-panel p {
+.notification-count {
+  position: absolute;
+  top: 2px;
+  right: 1px;
+  min-width: 16px;
+  border: 2px solid var(--surface);
+  border-radius: 12px;
+  background: #c00;
+  color: white;
+  font-size: 11px;
+  line-height: 16px;
   text-align: center;
-  padding: 24px 0;
-  color: var(--text-secondary);
+}
+
+.header-panel .notification {
+  align-items: flex-start;
+  padding-block: 12px;
+  line-height: 1.4;
+}
+
+.notification strong {
+  display: block;
+  margin-bottom: 2px;
 }
 
 .header-panel a {
