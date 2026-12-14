@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>YouTube Clone</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/header/header.css">
     <link rel="stylesheet" href="css/header/middle-side.css">
@@ -17,6 +18,7 @@
     <link rel="stylesheet" href="css/categories.css">
   </head>
   <body>
+    <a class="skip-link" href="#videos">Skip to videos</a>
     <header class="header">
       <div class="left-side">
         <button class="icon-button" aria-label="Menu">
@@ -149,6 +151,7 @@
       </div>
     </nav>
     <main>
+      <h1 class="visually-hidden">YouTube home</h1>
       <div class="categories" role="group" aria-label="Video categories">
         <label><input type="radio" name="category" checked><span>All</span></label>
         <label><input type="radio" name="category"><span>Music</span></label>
@@ -165,19 +168,19 @@
         <label><input type="radio" name="category"><span>Watched</span></label>
         <label><input type="radio" name="category"><span>New to you</span></label>
       </div>
-      <div class="grid-videos">
-        <div class="video">
+      <div class="grid-videos" id="videos" tabindex="-1">
+        <article class="video">
           <a href="https://youtu.be/n2RNcPRtAiY?si=2RYrtOPf_EWZOCWs" class="video-preview text-link">
             <img class="thumbnail" src="thumbnail/thumbnail-1.webp" alt="Talking Tech and AI with Google CEO Sundar Pichai!">
             <span class="duration">14:20</span>
           </a>
           <div class="video-description">
             <a href="https://www.youtube.com/@mkbhd" class="text-link">
-              <img class="channel-picture" src="profile pictures/channel-1.jpeg" alt="error picture">
+              <img class="channel-picture" src="profile pictures/channel-1.jpeg" alt="Marques Brownlee">
             </a>
             <div>
               <a href="https://youtu.be/n2RNcPRtAiY?si=2RYrtOPf_EWZOCWs" class="text-link">
-                <p class="video-title">Talking Tech and AI with Google CEO Sundar Pichai!</p>
+                <h2 class="video-title">Talking Tech and AI with Google CEO Sundar Pichai!</h2>
               </a>
               <a href="https://www.youtube.com/@mkbhd" class="text-link">
                 <p class="channel-name">Marques Brownlee</p>
@@ -193,20 +196,20 @@
               </div>
             </details>
           </div>
-        </div>
-        
-        <div class="video">
+        </article>
+
+        <article class="video">
           <a href="https://youtu.be/mP0RAo9SKZk?si=RqCn3gHdjnUnL57n" class="video-preview text-link">
             <img class="thumbnail" src="thumbnail/thumbnail-2.webp" alt="Try Not To Laugh Challenge #9">
             <span class="duration">8:22</span>
           </a>
           <div class="video-description">
             <a href="https://www.youtube.com/@markiplier" class="text-link">
-              <img class="channel-picture" src="profile pictures/channel-2.jpeg" alt="error picture">
+              <img class="channel-picture" src="profile pictures/channel-2.jpeg" alt="Markiplier">
             </a>
             <div>
               <a href="https://youtu.be/mP0RAo9SKZk?si=RqCn3gHdjnUnL57n" class="text-link">
-                <p class="video-title">Try Not To Laugh Challenge #9</p>
+                <h2 class="video-title">Try Not To Laugh Challenge #9</h2>
               </a>
               <a href="https://www.youtube.com/@markiplier" class="text-link">
                 <p class="channel-name">Markiplier</p>
@@ -222,20 +225,20 @@
               </div>
             </details>
           </div>
-        </div>
+        </article>
 
-        <div class="video">
+        <article class="video">
           <a href="https://youtu.be/094y1Z2wpJg?si=Vxq0GhJqlQE4M7dY" class="video-preview text-link">
             <img class="thumbnail" src="thumbnail/thumbnail-4.webp" alt="The Simplest Math Problem No One Can Solve - Collatz Conjecture">
             <span class="duration">22:09</span>
           </a>
           <div class="video-description">
             <a href="https://www.youtube.com/@veritasium" class="text-link">
-              <img class="channel-picture" src="profile pictures/channel-4.jpeg" alt="error picture">
+              <img class="channel-picture" src="profile pictures/channel-4.jpeg" alt="Veritasium">
             </a>
             <div>
               <a href="https://youtu.be/094y1Z2wpJg?si=Vxq0GhJqlQE4M7dY" class="text-link">
-                <p class="video-title">The Simplest Math Problem No One Can Solve - Collatz Conjecture</p>
+                <h2 class="video-title">The Simplest Math Problem No One Can Solve - Collatz Conjecture</h2>
               </a>
               <a href="https://www.youtube.com/@veritasium" class="text-link">
                 <p class="channel-name">Veritasium</p>
@@ -251,20 +254,20 @@
               </div>
             </details>
           </div>
-        </div>
+        </article>
 
-        <div class="video">
+        <article class="video">
           <a href="https://youtu.be/86CQq3pKSUw?si=iX-9BVKSJSSHS3_z" class="video-preview text-link">
             <img class="thumbnail" src="thumbnail/thumbnail-5.webp" alt="Kadane's Algorithm to Maximum Sum Subarray Problem">
             <span class="duration">11:17</span>
           </a>
           <div class="video-description">
             <a href="https://www.youtube.com/@CSDojo" class="text-link">
-              <img class="channel-picture" src="profile pictures/channel-5.jpeg" alt="error picture">
+              <img class="channel-picture" src="profile pictures/channel-5.jpeg" alt="CS Dojo">
             </a>
             <div>
               <a href="https://youtu.be/86CQq3pKSUw?si=iX-9BVKSJSSHS3_z" class="text-link">
-                <p class="video-title">Kadane's Algorithm to Maximum Sum Subarray Problem</p>
+                <h2 class="video-title">Kadane's Algorithm to Maximum Sum Subarray Problem</h2>
               </a>
               <a href="https://www.youtube.com/@CSDojo" class="text-link">
                 <p class="channel-name">CS Dojo</p>
@@ -280,20 +283,20 @@
               </div>
             </details>
           </div>
-        </div>
+        </article>
 
-        <div class="video">
+        <article class="video">
           <a href="https://youtu.be/yXWw0_UfSFg?si=dmCjPQtzO5cPyPN4" class="video-preview text-link">
             <img class="thumbnail" src="thumbnail/thumbnail-6.webp" alt="Anything You Can Fit In The Circle I’ll Pay For">
             <span class="duration">19:59</span>
           </a>
           <div class="video-description">
             <a href="https://www.youtube.com/@MrBeast" class="text-link">
-              <img class="channel-picture" src="profile pictures/channel-6.jpeg" alt="error picture">
+              <img class="channel-picture" src="profile pictures/channel-6.jpeg" alt="MrBeast">
             </a>
             <div>
               <a href="https://youtu.be/yXWw0_UfSFg?si=dmCjPQtzO5cPyPN4" class="text-link">
-                <p class="video-title">Anything You Can Fit In The Circle I’ll Pay For</p>
+                <h2 class="video-title">Anything You Can Fit In The Circle I’ll Pay For</h2>
               </a>
               <a href="https://www.youtube.com/@MrBeast" class="text-link">
                 <p class="channel-name">MrBeast</p>
@@ -309,20 +312,20 @@
               </div>
             </details>
           </div>
-        </div>
+        </article>
 
-        <div class="video">
+        <article class="video">
           <a href="https://youtu.be/fNVa1qMbF9Y?si=DnH2PxKFP62lneMQ" class="video-preview text-link">
             <img class="thumbnail" src="thumbnail/thumbnail-7.webp" alt="Why Planes Don't Fly Over Tibet">
             <span class="duration">10:13</span>
           </a>
           <div class="video-description">
             <a href="https://www.youtube.com/@RealLifeLore" class="text-link">
-              <img class="channel-picture" src="profile pictures/channel-7.jpeg" alt="error picture">
+              <img class="channel-picture" src="profile pictures/channel-7.jpeg" alt="RealLifeLore">
             </a>
             <div>
               <a href="https://youtu.be/fNVa1qMbF9Y?si=DnH2PxKFP62lneMQ" class="text-link">
-                <p class="video-title">Why Planes Don't Fly Over Tibet</p>
+                <h2 class="video-title">Why Planes Don't Fly Over Tibet</h2>
               </a>
               <a href="https://www.youtube.com/@RealLifeLore" class="text-link">
                 <p class="channel-name">RealLifeLore</p>
@@ -338,17 +341,17 @@
               </div>
             </details>
           </div>
-        </div>
+        </article>
 
-        <div class="video">
+        <article class="video">
           <div class="video-preview">
-            <img class="thumbnail" src="thumbnail/thumbnail-8.webp" alt="Inside The World's Biggest Passenger Plane">
+            <img class="thumbnail" src="thumbnail/thumbnail-8.webp" alt="">
             <span class="duration">7:12</span>
           </div>
           <div class="video-description">
-            <img class="channel-picture" src="profile pictures/channel-8.jpeg" alt="error picture">
+            <img class="channel-picture" src="profile pictures/channel-8.jpeg" alt="">
             <div>
-              <p class="video-title">Inside The World's Biggest Passenger Plane</p>
+              <h2 class="video-title">Inside The World's Biggest Passenger Plane</h2>
               <p class="channel-name">Tech Vision</p>
               <p class="views-date">3.7M views · 10 months ago</p>
             </div>
@@ -361,17 +364,17 @@
               </div>
             </details>
           </div>
-        </div>
+        </article>
 
-        <div class="video">
+        <article class="video">
           <div class="video-preview">
-            <img class="thumbnail" src="thumbnail/thumbnail-9.webp" alt="The SECRET to Super Human STRENGTH">
+            <img class="thumbnail" src="thumbnail/thumbnail-9.webp" alt="">
             <span class="duration">13:17</span>
           </div>
           <div class="video-description">
-            <img class="channel-picture" src="profile pictures/channel-9.jpeg" alt="error picture">
+            <img class="channel-picture" src="profile pictures/channel-9.jpeg" alt="">
             <div>
-              <p class="video-title">The SECRET to Super Human STRENGTH</p>
+              <h2 class="video-title">The SECRET to Super Human STRENGTH</h2>
               <p class="channel-name">ThenX</p>
               <p class="views-date">20M views · 3 year ago</p>
             </div>
@@ -384,17 +387,17 @@
               </div>
             </details>
           </div>
-        </div>
+        </article>
 
-        <div class="video">
+        <article class="video">
           <div class="video-preview">
-            <img class="thumbnail" src="thumbnail/thumbnail-10.webp" alt="How The World's Largest Cruise Ship Makes 30,000 Meals Every Day">
+            <img class="thumbnail" src="thumbnail/thumbnail-10.webp" alt="">
             <span class="duration">7:53</span>
           </div>
           <div class="video-description">
-            <img class="channel-picture" src="profile pictures/channel-10.jpeg" alt="error picture">
+            <img class="channel-picture" src="profile pictures/channel-10.jpeg" alt="">
             <div>
-              <p class="video-title">How The World's Largest Cruise Ship Makes 30,000 Meals Every Day</p>
+              <h2 class="video-title">How The World's Largest Cruise Ship Makes 30,000 Meals Every Day</h2>
               <p class="channel-name">Business Insider</p>
               <p class="views-date">14M views · 1 year ago</p>
             </div>
@@ -407,17 +410,17 @@
               </div>
             </details>
           </div>
-        </div>
+        </article>
 
-        <div class="video">
+        <article class="video">
           <div class="video-preview">
-            <img class="thumbnail" src="thumbnail/thumbnail-11.webp" alt="Dubai's Crazy Underwater Train and Other Things #Only in Dubai">
+            <img class="thumbnail" src="thumbnail/thumbnail-11.webp" alt="">
             <span class="duration">4:10</span>
           </div>
           <div class="video-description">
-            <img class="channel-picture" src="profile pictures/channel-11.jpeg" alt="error picture">
+            <img class="channel-picture" src="profile pictures/channel-11.jpeg" alt="">
             <div>
-              <p class="video-title">Dubai's Crazy Underwater Train and Other Things #Only in Dubai</p>
+              <h2 class="video-title">Dubai's Crazy Underwater Train and Other Things #Only in Dubai</h2>
               <p class="channel-name">Destination Tips</p>
               <p class="views-date">3M views · 1 year ago</p>
             </div>
@@ -430,17 +433,17 @@
               </div>
             </details>
           </div>
-        </div>
+        </article>
 
-        <div class="video">
+        <article class="video">
           <div class="video-preview">
-            <img class="thumbnail" src="thumbnail/thumbnail-12.webp" alt="What would happen if you didn’t drink water? - Mia Nacamulli">
+            <img class="thumbnail" src="thumbnail/thumbnail-12.webp" alt="">
             <span class="duration">4:51</span>
           </div>
           <div class="video-description">
-            <img class="channel-picture" src="profile pictures/channel-12.jpeg" alt="error picture">
+            <img class="channel-picture" src="profile pictures/channel-12.jpeg" alt="">
             <div>
-              <p class="video-title">What would happen if you didn’t drink water? - Mia Nacamulli</p>
+              <h2 class="video-title">What would happen if you didn’t drink water? - Mia Nacamulli</h2>
               <p class="channel-name">TED-Ed</p>
               <p class="views-date">12M views · 5 years ago</p>
             </div>
@@ -453,17 +456,17 @@
               </div>
             </details>
           </div>
-        </div>
+        </article>
 
-        <div class="video">
+        <article class="video">
           <div class="video-preview">
-            <img class="thumbnail" src="thumbnail/thumbnail-3.webp" alt="Crazy Tik Toks Taken Moments Before DISASTER">
+            <img class="thumbnail" src="thumbnail/thumbnail-3.webp" alt="">
             <span class="duration">9:13</span>
           </div>
           <div class="video-description">
-            <img class="channel-picture" src="profile pictures/channel-3.jpeg" alt="error picture">
+            <img class="channel-picture" src="profile pictures/channel-3.jpeg" alt="">
             <div>
-              <p class="video-title">Crazy Tik Toks Taken Moments Before DISASTER</p>
+              <h2 class="video-title">Crazy Tik Toks Taken Moments Before DISASTER</h2>
               <p class="channel-name">SSSniperWolf</p>
               <p class="views-date">12M views · 1 year ago</p>
             </div>
@@ -476,7 +479,7 @@
               </div>
             </details>
           </div>
-        </div>
+        </article>
       </div>
     </main>
   </body>

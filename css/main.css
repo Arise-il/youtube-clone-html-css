@@ -151,3 +151,35 @@ body {
     font-size: 15px;
   }
 }
+
+.visually-hidden,
+.skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip-link:focus {
+  position: fixed;
+  top: 8px;
+  left: 12px;
+  z-index: 101;
+  padding: 10px 16px;
+  background: white;
+  color: #065fd4;
+}
+
+.grid-videos,
+.video :focus-visible {
+  scroll-margin-top: 128px;
+  scroll-margin-bottom: 68px;
+}
+
+.video :focus-visible,
+.sidebar-item:focus-visible {
+  outline: 2px solid #065fd4;
+  outline-offset: -2px;
+}
