@@ -10,7 +10,6 @@
   width: 100%;
   aspect-ratio: 16 / 9;
   object-fit: cover;
-  border-radius: 12px;
 }
 
 .video-description {
@@ -56,6 +55,30 @@
 .video-preview {
   display: block;
   position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.watch-progress {
+  position: absolute;
+  inset: auto 0 0;
+  width: 100%;
+  height: 4px;
+  appearance: none;
+  border: 0;
+  background: rgb(255 255 255 / 60%);
+}
+
+.watch-progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+.watch-progress::-webkit-progress-value {
+  background: #f03;
+}
+
+.watch-progress::-moz-progress-bar {
+  background: #f03;
 }
 
 .video {
@@ -111,13 +134,13 @@
     pointer-events: auto;
   }
 
-  .video:has(.video-preview:hover, .preview-actions:hover) .thumbnail {
+  .video:has(.video-preview:hover, .preview-actions:hover) .video-preview {
     border-radius: 0;
   }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .thumbnail,
+  .video-preview,
   .preview-actions {
     transition: border-radius 180ms, opacity 150ms;
   }
@@ -200,7 +223,7 @@
     padding: 4px 0 16px;
   }
 
-  .thumbnail {
+  .video-preview {
     border-radius: 0;
   }
 
