@@ -1,0 +1,91 @@
+.theme-toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 42px;
+  padding: 0 16px;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: var(--control-bg);
+}
+
+#dark-mode {
+  appearance: none;
+  margin: 0;
+  width: 36px;
+  height: 20px;
+  padding: 3px;
+  border-radius: 12px;
+  background: var(--text-secondary);
+  cursor: pointer;
+}
+
+#dark-mode::before {
+  content: "";
+  display: block;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--surface);
+}
+
+#dark-mode:checked {
+  background: var(--focus-color);
+}
+
+#dark-mode:checked::before {
+  transform: translateX(16px);
+}
+
+:root:has(#dark-mode:checked) {
+  color-scheme: dark;
+  --surface: #0f0f0f;
+  --text-primary: #f1f1f1;
+  --text-secondary: #aaa;
+  --control-bg: #272727;
+  --control-hover: #3f3f3f;
+  --divider: #383838;
+  --search-border: #444;
+  --search-button-bg: #222;
+  --search-shadow: #080808;
+  --focus-color: #3ea6ff;
+
+  .header-panel,
+  .options-list {
+    background: #212121;
+  }
+
+  img[src^="icons/"]:not(.youtube-logo) {
+    filter: invert(1);
+  }
+
+  .menu-toggle {
+    background-image: none;
+    display: grid;
+    place-items: center;
+  }
+
+  .menu-toggle::after {
+    content: "";
+    width: 24px;
+    height: 24px;
+    filter: invert(1);
+    background: url("../icons/hamburger-menu.svg") center / contain no-repeat;
+  }
+
+  /* Overlay only the wordmark so the play button keeps its original colors. */
+  .brand {
+    position: relative;
+  }
+
+  .brand::after {
+    content: "";
+    position: absolute;
+    inset: 0 0 0 12px;
+    filter: invert(1);
+    background: url("../icons/youtube-logo.svg") center / contain no-repeat;
+    clip-path: inset(0 0 0 33%);
+  }
+}

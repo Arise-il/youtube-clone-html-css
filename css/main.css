@@ -161,7 +161,7 @@
 
 .video-options summary:hover,
 .video-options[open] summary {
-  background: #eee;
+  background: var(--control-hover);
 }
 
 .options-list {

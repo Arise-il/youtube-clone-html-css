@@ -18,13 +18,14 @@
     <link rel="stylesheet" href="css/shorts.css">
     <link rel="stylesheet" href="css/sidebar.css">
     <link rel="stylesheet" href="css/categories.css">
+    <link rel="stylesheet" href="css/theme.css">
   </head>
   <body>
     <a class="skip-link" href="#videos">Skip to videos</a>
     <header class="header">
       <div class="left-side">
         <input class="icon-button menu-toggle" type="checkbox" aria-label="Toggle navigation" aria-controls="navigation">
-        <a href="https://www.youtube.com/">
+        <a class="brand" href="https://www.youtube.com/">
           <img class="youtube-logo" src="icons/youtube-logo.svg" alt="YouTube">
         </a>
         <span class="region">MA</span>
@@ -65,6 +66,10 @@
       </div>
       <div class="header-panel" id="account-panel" popover>
         <h2>Account</h2>
+        <label class="theme-toggle">
+          Dark mode
+          <input id="dark-mode" type="checkbox" role="switch">
+        </label>
         <a href="https://www.youtube.com/feed/you">
           <img src="icons/your_channel.png" alt="">
           You
