@@ -17,28 +17,36 @@
   <body>
     <header class="header">
       <div class="left-side">
-        <img class="hamburger-menu" src="icons/hamburger-menu.svg" alt="error menu">
-        <a href="https://www.youtube.com/" class="text-link">
-          <img class="youtube-logo" src="icons/youtube-logo.svg" alt="error logo">
+        <button class="icon-button" aria-label="Menu">
+          <img src="icons/hamburger-menu.svg" alt="">
+        </button>
+        <a href="https://www.youtube.com/">
+          <img class="youtube-logo" src="icons/youtube-logo.svg" alt="YouTube">
         </a>
-        <div class="region">MA</div>
+        <span class="region">MA</span>
       </div>
       <div class="middle-side">
-        <input class="search-input" type="text" placeholder="Search">
-        <button class="search-button">
-          <img class="search-icon" src="icons/search.svg" alt="error search icon">
+        <input class="search-input" type="search" placeholder="Search" aria-label="Search">
+        <button class="search-button" aria-label="Search">
+          <img src="icons/search.svg" alt="">
         </button>
-        <button class="micro-button">
-          <img src="icons/voice-search-icon.svg" alt="error voice-search-icon">
+        <button class="icon-button micro-button" aria-label="Search with your voice">
+          <img src="icons/voice-search-icon.svg" alt="">
         </button>
       </div>
       <div class="right-side">
-        <div class="create-button">
-          <img class="upload-icon" src="icons/upload.svg" alt="error upload">
-          <p class="Create-text">Create</p>
-        </div>
-        <img class="notifications-icon" src="icons/notifications.svg" alt="error notifications">
-        <img class="cat_profile_picture" src="profile pictures/cat_profile_picture.png" alt="error profile picture">
+        <button class="create-button">
+          <svg width="24" height="24" aria-hidden="true">
+            <path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2"/>
+          </svg>
+          Create
+        </button>
+        <button class="icon-button" aria-label="Notifications">
+          <img src="icons/notifications.svg" alt="">
+        </button>
+        <button class="icon-button" aria-label="Account">
+          <img class="profile-picture" src="profile pictures/cat_profile_picture.png" alt="">
+        </button>
       </div>
     </header>
     <nav class="side-bar">

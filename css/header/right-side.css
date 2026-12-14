@@ -1,34 +1,22 @@
 .right-side {
   display: flex;
   align-items: center;
+  gap: 8px;
 }
 
-.create-button {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-color: hsl(0, 0%, 95%);
-  height: 40px;
-  width: 100px;
-  border: none;
-  border-radius: 20px;
-}
-.upload-icon {
-  height: 30px;
-  margin-right: 2px;
-}
-.Create-text {
-  font-size: 12px;
-  margin-left: 2px;
+.header .create-button {
+  gap: 6px;
+  padding: 0 16px 0 10px;
+  height: 36px;
+  border-radius: 18px;
+  background: #f2f2f2;
+  font-size: 14px;
+  font-weight: 500;
 }
 
-.notifications-icon {
-  height: 28px;
-  margin-left: 8px;
-}
-
-.cat_profile_picture {
-  height: 28px;
-  margin-left: 20px;
-  border-radius: 20px;
+.header .profile-picture {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
 }

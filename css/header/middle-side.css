@@ -1,42 +1,48 @@
 .middle-side {
   display: flex;
   align-items: center;
+  justify-content: flex-end;
+  flex: 1;
+  min-width: 0;
+  max-width: 640px;
 }
 
 .search-input {
-  padding-left: 16px;
-  height: 30px;
-  border-width: 0.5px;
-  border-color: hsl(0, 0%, 50%);
-  border-style: solid;
-  width: 425px;
-  border-top-left-radius: 30px;
-  border-bottom-left-radius: 30px;
-  border-top-right-radius: 0px;
-  border-bottom-right-radius: 0px;
+  flex: 1;
+  min-width: 0;
+  box-sizing: border-box;
+  height: 40px;
+  border: 1px solid #ccc;
+  border-radius: 20px 0 0 20px;
+  padding: 0 16px;
+  font: inherit;
+  box-shadow: inset 0 1px 2px #eee;
 }
 
-.search-button {
-  height: 33.6px;
-  border-width: 0.5px;
-  border-color: hsl(0, 0%, 50%);
-  border-style: solid;
-  border-top-left-radius: 0px;
-  border-bottom-left-radius: 0px;
-  border-top-right-radius: 30px;
-  border-bottom-right-radius: 30px;
-  border-left: none;
+.header .search-input:focus {
+  outline: none;
+  border-color: #065fd4;
+}
+
+.header .search-button {
   width: 64px;
+  height: 40px;
+  border: 1px solid #ccc;
+  border-left: none;
+  border-radius: 0 20px 20px 0;
+  background: #f8f8f8;
 }
 
-.search-icon {
-  height: 24px;
+.header .micro-button {
+  margin-left: 12px;
+  background: #f2f2f2;
 }
 
-.micro-button {
-  height: 33px;
-  width: 33px;
-  border: none;
-  border-radius: 20px;
-  margin-left: 10px;
+@media (max-width: 640px) {
+  .header .search-button {
+    width: 40px;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+  }
 }
