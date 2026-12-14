@@ -2,13 +2,13 @@
   position: fixed;
   inset: 0 0 auto;
   z-index: 100;
-  height: 56px;
+  height: var(--header-height);
   padding: 0 16px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 24px;
-  background: white;
+  background: var(--surface);
 }
 
 .header button {
@@ -35,11 +35,11 @@
 }
 
 .header button:hover {
-  background-color: #e5e5e5;
+  background-color: var(--control-hover);
 }
 
 .header :focus-visible {
-  outline: 2px solid #065fd4;
+  outline: 2px solid var(--focus-color);
   outline-offset: 2px;
 }
 

@@ -9,8 +9,8 @@
   padding: 0 16px 0 10px;
   height: 36px;
   border-radius: 18px;
-  background: #f2f2f2;
-  font-size: 14px;
+  background: var(--control-bg);
+  font-size: var(--body-size);
   font-weight: 500;
 }
 

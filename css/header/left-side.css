@@ -12,5 +12,5 @@
   align-self: flex-start;
   margin: 4px 0 0 4px;
   font-size: 10px;
-  color: #606060;
+  color: var(--text-secondary);
 }

@@ -1,14 +1,14 @@
 .categories {
   position: sticky;
-  top: 56px;
+  top: var(--header-height);
   z-index: 2;
   display: flex;
   gap: 12px;
-  padding: 12px 20px;
+  padding: 12px var(--feed-gutter);
   overflow-x: auto;
   scrollbar-width: thin;
   scrollbar-color: transparent transparent;
-  background: white;
+  background: var(--surface);
 }
 
 .categories:hover,
@@ -35,30 +35,30 @@
   display: block;
   padding: 0 12px;
   border-radius: 8px;
-  background: #f2f2f2;
+  background: var(--control-bg);
   white-space: nowrap;
-  font-size: 14px;
+  font-size: var(--body-size);
   font-weight: 500;
   line-height: 32px;
 }
 
 .categories label:hover span {
-  background: #e5e5e5;
+  background: var(--control-hover);
 }
 
 .categories input:checked + span {
-  background: #0f0f0f;
-  color: white;
+  background: var(--text-primary);
+  color: var(--surface);
 }
 
 .categories input:focus-visible + span {
-  outline: 2px solid #065fd4;
+  outline: 2px solid var(--focus-color);
   outline-offset: 2px;
 }
 
 @media (max-width: 1100px) {
   .categories {
-    padding: 8px 12px;
+    padding: 8px var(--feed-gutter);
     gap: 8px;
     scrollbar-width: none;
   }
