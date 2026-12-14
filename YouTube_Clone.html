@@ -38,18 +38,41 @@
         </button>
       </div>
       <div class="right-side">
-        <button class="create-button">
+        <button class="create-button" popovertarget="create-panel">
           <svg width="24" height="24" aria-hidden="true">
             <path d="M12 4v16M4 12h16" stroke="currentColor" stroke-width="2"/>
           </svg>
           Create
         </button>
-        <button class="icon-button" aria-label="Notifications">
+        <button class="icon-button" aria-label="Notifications" popovertarget="notifications-panel">
           <img src="icons/notifications.svg" alt="">
         </button>
-        <button class="icon-button" aria-label="Account">
+        <button class="icon-button" aria-label="Account" popovertarget="account-panel">
           <img class="profile-picture" src="profile pictures/cat_profile_picture.png" alt="">
         </button>
+      </div>
+      <div class="header-panel" id="create-panel" popover>
+        <a href="https://www.youtube.com/upload">
+          <img src="icons/upload.svg" alt="">
+          Upload video
+        </a>
+        <a href="https://studio.youtube.com/">YouTube Studio</a>
+      </div>
+      <div class="header-panel" id="notifications-panel" popover>
+        <h2>Notifications</h2>
+        <p>No new notifications</p>
+      </div>
+      <div class="header-panel" id="account-panel" popover>
+        <h2>Account</h2>
+        <a href="https://www.youtube.com/feed/you">
+          <img src="icons/your_channel.png" alt="">
+          You
+        </a>
+        <a href="https://www.youtube.com/feed/history">
+          <img src="icons/history.png" alt="">
+          History
+        </a>
+        <a href="https://www.youtube.com/account">Settings</a>
       </div>
     </header>
     <nav id="navigation" class="side-bar" aria-label="Main">

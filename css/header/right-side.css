@@ -20,3 +20,58 @@
   border-radius: 50%;
   object-fit: cover;
 }
+
+.header-panel {
+  position: fixed;
+  inset: var(--header-height) 16px auto auto;
+  margin: 0;
+  padding: 8px 0;
+  width: 220px;
+  max-width: calc(100% - 32px);
+  max-height: calc(100dvh - var(--header-height) - 32px);
+  overflow: auto;
+  border: none;
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text-primary);
+  box-shadow: 0 4px 24px rgb(0 0 0 / 18%);
+  font-size: var(--body-size);
+}
+
+#create-panel {
+  right: 112px;
+}
+
+#notifications-panel {
+  width: 320px;
+  right: clamp(16px, 100% - 336px, 64px);
+}
+
+.header-panel h2 {
+  margin: 0;
+  padding: 8px 16px 12px;
+  font-size: var(--title-size);
+  border-bottom: 1px solid var(--divider);
+}
+
+.header-panel p {
+  text-align: center;
+  padding: 24px 0;
+  color: var(--text-secondary);
+}
+
+.header-panel a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 16px;
+  min-height: 42px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.header-panel a:hover,
+.header-panel a:focus-visible {
+  background: var(--control-bg);
+  outline-offset: -2px;
+}

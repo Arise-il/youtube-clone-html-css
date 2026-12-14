@@ -55,3 +55,30 @@
     display: none;
   }
 }
+
+.header button[aria-label] {
+  position: relative;
+}
+
+.header button[aria-label]::after {
+  content: attr(aria-label);
+  position: absolute;
+  top: calc(100% + 12px);
+  padding: 8px 10px;
+  background: #555;
+  color: white;
+  border-radius: 6px;
+  font-size: 12px;
+  white-space: nowrap;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+.right-side button::after {
+  right: 0;
+}
+
+.header:not(:has(:popover-open)) button[aria-label]:is(:hover, :focus-visible)::after {
+  visibility: visible;
+  transition: visibility 0s 350ms;
+}
