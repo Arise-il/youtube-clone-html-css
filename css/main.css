@@ -55,3 +55,71 @@ body {
   color: inherit;
   text-decoration: none;
 }
+
+.video-preview {
+  display: block;
+  position: relative;
+}
+
+.duration {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: rgb(0 0 0 / 80%);
+  color: white;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.video-options {
+  position: relative;
+  margin-left: auto;
+}
+
+.video-options summary {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  list-style: none;
+}
+
+.video-options summary::before {
+  content: "";
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 -6px, 0 6px;
+}
+
+.video-options summary:hover,
+.video-options[open] summary {
+  background: #eee;
+}
+
+.options-list {
+  position: absolute;
+  right: 0;
+  top: 36px;
+  z-index: 1;
+  padding: 8px 0;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 4px 20px rgb(0 0 0 / 18%);
+}
+
+.options-list button {
+  display: block;
+  padding: 10px 16px;
+  border: none;
+  background: transparent;
+  color: #606060;
+  font: inherit;
+  font-size: 14px;
+  white-space: nowrap;
+}

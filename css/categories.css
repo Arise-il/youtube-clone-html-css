@@ -1,7 +1,7 @@
 .categories {
   position: sticky;
   top: 56px;
-  z-index: 1;
+  z-index: 2;
   display: flex;
   gap: 12px;
   padding: 12px 20px;
