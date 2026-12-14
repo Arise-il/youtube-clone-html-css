@@ -55,3 +55,11 @@
   outline: 2px solid #065fd4;
   outline-offset: 2px;
 }
+
+@media (max-width: 1100px) {
+  .categories {
+    padding: 8px 12px;
+    gap: 8px;
+    scrollbar-width: none;
+  }
+}
