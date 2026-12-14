@@ -22,9 +22,7 @@
     <a class="skip-link" href="#videos">Skip to videos</a>
     <header class="header">
       <div class="left-side">
-        <button class="icon-button" aria-label="Menu">
-          <img src="icons/hamburger-menu.svg" alt="">
-        </button>
+        <input class="icon-button menu-toggle" type="checkbox" aria-label="Toggle navigation" aria-controls="navigation">
         <a href="https://www.youtube.com/">
           <img class="youtube-logo" src="icons/youtube-logo.svg" alt="YouTube">
         </a>
@@ -54,7 +52,7 @@
         </button>
       </div>
     </header>
-    <nav class="side-bar" aria-label="Main">
+    <nav id="navigation" class="side-bar" aria-label="Main">
       <div class="sidebar-group">
         <a class="sidebar-item" href="./YouTube_Clone.html" aria-current="page">
           <img src="icons/home.svg" alt="">
@@ -129,22 +127,43 @@
       </div>
       <div class="sidebar-group">
         <h2>More from YouTube</h2>
-        <div class="sidebar-item">Try Premium</div>
-        <div class="sidebar-item">YouTube Music</div>
-        <div class="sidebar-item">YouTube Kids</div>
+        <div class="sidebar-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="5" width="22" height="14" rx="4" fill="#f00"/><path fill="white" d="M10 8v8l6-4z"/></svg>
+          Try Premium
+        </div>
+        <div class="sidebar-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f00"/><circle cx="12" cy="12" r="7" stroke="white" fill="none"/><path fill="white" d="M10 8v8l6-4z"/></svg>
+          YouTube Music
+        </div>
+        <div class="sidebar-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(-12 12 12)"><rect x="2" y="4" width="20" height="16" rx="5" fill="#f00"/><path fill="white" d="M9 7v10l8-5z"/></g></svg>
+          YouTube Kids
+        </div>
       </div>
       <div class="sidebar-group">
         <h2>Explore</h2>
-        <div class="sidebar-item">Music</div>
-        <div class="sidebar-item">Gaming</div>
-        <div class="sidebar-item">Sports</div>
+        <div class="sidebar-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17V5l11-2v12M9 9l11-2M9 17a3 3 0 1 1-6 0 3 3 0 1 1 6 0M20 15a3 3 0 1 1-6 0 3 3 0 1 1 6 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/></svg>
+          Music
+        </div>
+        <div class="sidebar-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6h10q3 0 4 5l1 6q0 4-4 1l-3-3H9l-3 3q-4 3-4-1l1-6q1-5 4-5zM6 11h4M8 9v4M15 12h.4M18 10h.4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/></svg>
+          Gaming
+        </div>
+        <div class="sidebar-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v5a6 6 0 0 1-12 0zM6 5H2q0 6 5 6M18 5h4q0 6-5 6M12 14v6M7 21h10" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/></svg>
+          Sports
+        </div>
         <div class="sidebar-item">
           <img src="icons/down.png" alt="">
           Show more
         </div>
       </div>
       <div class="sidebar-group">
-        <div class="sidebar-item">Report history</div>
+        <div class="sidebar-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 22V4q4-3 8 0t8 0v11q-4 3-8 0t-8 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/></svg>
+          Report history
+        </div>
       </div>
       <div class="sidebar-group">
         <p>About Press Contact Us</p>

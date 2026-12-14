@@ -14,3 +14,15 @@
   font-size: 10px;
   color: var(--text-secondary);
 }
+
+.menu-toggle {
+  appearance: none;
+  margin: 0;
+  background: url("../../icons/hamburger-menu.svg") center / 24px no-repeat;
+  cursor: pointer;
+}
+
+.menu-toggle:hover,
+.menu-toggle:checked {
+  background-color: var(--control-hover);
+}
