@@ -1,0 +1,65 @@
+.shorts {
+  grid-column: 1 / -1;
+  min-width: 0;
+  scroll-margin-top: calc(var(--header-height) + 72px);
+}
+
+.shorts h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 16px;
+  font-size: 20px;
+}
+
+.shorts-list {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: clamp(152px, (100% - 48px) / 5, 260px);
+  gap: 12px;
+  margin: 0;
+  padding: 0 0 8px;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: var(--search-border) transparent;
+}
+
+.shorts-list li {
+  scroll-snap-align: start;
+}
+
+.shorts-list img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.shorts-list h3 {
+  margin: 10px 0 4px;
+  font-size: var(--title-size);
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+@media (max-width: 639px) {
+  .shorts {
+    margin-inline: var(--feed-gutter);
+  }
+}
+
+/* Keep subjects in view when landscape thumbnails are cropped to portrait. */
+.short-challenge {
+  object-position: 7% center;
+}
+
+.short-map {
+  object-position: left center;
+}
+
+.short-workout {
+  object-position: 76% center;
+}
