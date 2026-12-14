@@ -26,6 +26,10 @@
 }
 
 .video-title {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
   margin: 0 0 6px;
   font-size: var(--title-size);
   font-weight: 600;
@@ -52,6 +56,71 @@
 .video-preview {
   display: block;
   position: relative;
+}
+
+.video {
+  position: relative;
+}
+
+.preview-actions {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: grid;
+  gap: 6px;
+}
+
+.preview-actions input {
+  appearance: none;
+  width: 32px;
+  height: 32px;
+  margin: 0;
+  border-radius: 8px;
+  background: rgb(0 0 0 / 80%) center / 22px no-repeat;
+  cursor: pointer;
+}
+
+.preview-actions .watch-later {
+  background-image: url("../icons/clock.svg");
+}
+
+.preview-actions .queue {
+  background-image: url("../icons/queue.svg");
+}
+
+.preview-actions input:checked {
+  background-color: #0563c1;
+  background-image: url("../icons/check.svg");
+}
+
+.video .preview-actions input:focus-visible {
+  outline: 2px solid white;
+  outline-offset: -2px;
+}
+
+@media (hover: hover) {
+  .preview-actions {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .video-preview:hover + .preview-actions,
+  .preview-actions:hover,
+  .preview-actions:focus-within {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .video:has(.video-preview:hover, .preview-actions:hover) .thumbnail {
+    border-radius: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .thumbnail,
+  .preview-actions {
+    transition: border-radius 180ms, opacity 150ms;
+  }
 }
 
 .duration {
